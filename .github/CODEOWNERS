@@ -1,0 +1,8 @@
+# 00-start-project replaces these owners for each project.
+/.agents/    @mahadiatwork
+/docs/adr/   @mahadiatwork
+/.github/    @mahadiatwork
+/scripts/    @mahadiatwork
+
+# Add security-sensitive code, for example:
+# /src/features/signin/    @mahadiatwork

@@ -1,0 +1,26 @@
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env*
+!.env.example
+
+# Dependencies and build output (00-start-project adds stack entries)
+node_modules/
+vendor/
+.venv/
+__pycache__/
+dist/
+build/
+out/
+coverage/
+*.log
+logs/
+
+# Personal AI tool settings (shared agent files stay tracked)
+.claude/settings.local.json
+CLAUDE.local.md
