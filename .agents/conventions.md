@@ -4,6 +4,7 @@ Test for every name: a new team member can guess what is inside without opening 
 
 ## Files and folders
 - Lowercase words joined by hyphens: `reset-password`, not `rstPwd` or `ResetPassword2`.
+- Spell words out: `property-manager`, not `pm`. Short forms every developer knows are fine: `adr`, `api`, `auth`, `db`, `docs`, `lib`, `ops`, `src`, `ui`.
 - The stack's own rules win where they differ (React component files, framework route files). Record exceptions in `rules.project.md`.
 - A double underscore separates an ID or date from a name: `001__signin.md`, `2026-12-22__fahad.md`. Skill folders use hyphens only: `01-requirements`.
 - Group code by feature, not by file type, and reuse the spec's name: spec `001__signin` lives in `src/features/signin/`.
